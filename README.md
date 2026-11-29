@@ -3,13 +3,13 @@
 <p align="left">
   🎓 Software Engineering student at Anhembi Morumbi<br>
   💻 Building full-stack & backend projects with Python, Java, Flask, PostgreSQL, and Flet<br>
-  🔎 Looking for a Software Development opportunity (Internship/Junior)<br>
+  🔎 Looking for a Software Development opportunity<br>
   💪 Bodybuilder & tech enthusiast
 </p>
 
 ## About Me
 
-<img src="koi/koi.gif" width="210" align="right" alt="My koi" />
+<img src="koi/koi.gif" width="300" align="right" alt="My koi" />
 
 I'm a self-taught developer and Software Engineering student. I balance my degree, coding sessions, heavy training, and a full-time job as a receptionist. Since I started programming, I've focused on learning by building real projects instead of only following tutorials.
 
