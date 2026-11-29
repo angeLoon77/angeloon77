@@ -63,20 +63,15 @@ A workout tracker for Android and desktop that I'm building solo (currently v1.3
   <img src="koi/koi.gif" width="256" alt="My koi" />
 </p>
 
-<sub>My most used languages, plus a pixel-art koi redrawn every night from my GitHub activity with <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>: languages color it, contributions grow it, and streaks mark it.</sub>
-
 ## 🌍 Spoken Languages
 
 🇧🇷 Portuguese – Native<br>
 🇬🇧 English – B2<br>
 🇩🇪 German – Beginner (started October 2026 🚀)
 
-<!--
-TODO: fill in your links, then delete the comment markers around this block
-to show the section on your profile.
 
 ## 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sinval-gabriel/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sinvalgdev@gmail.com)
 -->
