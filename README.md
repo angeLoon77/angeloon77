@@ -9,7 +9,7 @@
 
 ## About Me
 
-<img src="koi/koi.gif" width="300" align="right" alt="My koi" />
+<img src="koi/koi.gif" width="200" align="right" alt="My koi" />
 
 I'm a self-taught developer and Software Engineering student. I balance my degree, coding sessions, heavy training, and a full-time job as a receptionist. Since I started programming, I've focused on learning by building real projects instead of only following tutorials.
 
