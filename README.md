@@ -3,7 +3,6 @@
 <p align="left">
   🎓 Software Engineering student at Anhembi Morumbi<br>
   💻 Building full-stack & backend projects with Python, Java, Flask, PostgreSQL, and Flet<br>
-  🔎 Looking for a Software Development opportunity<br>
   💪 Bodybuilder & tech enthusiast
 </p>
 
