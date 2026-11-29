@@ -3,7 +3,7 @@
 # Hey, I'm Gabriel 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Software+Engineering+Student+at+ETEP;Building+Full-Stack+%26+Backend+Projects;Python+%E2%80%A2+Java+%E2%80%A2+Flask+%E2%80%A2+PostgreSQL+%E2%80%A2+Flet;Looking+for+Internship+%2F+Junior+Dev+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+Engineering+Student+at+Anhembi+Morumbi;Building+Full-Stack+%26+Backend+Projects;Python+%E2%80%A2+Java+%E2%80%A2+Flask+%E2%80%A2+PostgreSQL+%E2%80%A2+Flet;Looking+for+Internship+%2F+Junior+Dev+Opportunities" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 <img align="right" src="koi/koi.gif" width="230" alt="My koi" />
 
-I'm a self-taught developer and **Software Engineering student at ETEP**, currently looking for a **Software Development opportunity (Internship / Junior)**.
+I'm a self-taught developer and **Software Engineering student at Anhembi Morumbi**, currently looking for a **Software Development opportunity (Internship / Junior)**.
 
 Between my degree, coding sessions with **Python and Java**, heavy training as a bodybuilder, and a full-time job as a receptionist, I keep learning the way that works best for me: **building real projects instead of only following tutorials**.
 
