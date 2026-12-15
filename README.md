@@ -24,7 +24,7 @@ I'm a self-taught developer and Software Engineering student. I balance my degre
 
 ### [Backbone (App)](https://github.com/angeLoon77/Backbone-APP) & [API](https://github.com/angeLoon77/Backbone-API)
 
-A workout tracker for Android and desktop that I'm building solo (currently v1.31a). Instead of typing each record by hand, you paste your whole workout as plain text—in the format I already use to log my training—and the app extracts everything automatically.
+A workout tracker for Android and desktop that I'm building solo (currently v1.33a). Instead of typing each record by hand, you paste your whole workout as plain text—in the format I already use to log my training—and the app extracts everything automatically.
 
 <br clear="left" />
 
@@ -37,16 +37,16 @@ A workout tracker for Android and desktop that I'm building solo (currently v1.3
 **What I learned building it**
 - Migrating an application from a local SQLite database to a client-server architecture.
 - Building and deploying a secure backend API using Flask and Docker (hosted on Render).
-- Implementing JWT/token-based authentication for user sessions.
+- Implementing signed-token authentication for user sessions.
+- Protecting the API with rate limiting (Flask-Limiter) per user and per IP, including reading the real client IP behind Render's proxy.
 - Designing a robust regex parser to handle numerous edge cases (decimal weights, one-sided reps, failure tags).
-
-*Tech: Python, Flet, Flask, PostgreSQL, Docker, REST APIs, Regex*
+ 
+*Tech: Python, Flet, Flask, PostgreSQL, Docker, REST APIs, Regex, Rate limiting*
 
 ## Spoken Languages
 
 🇧🇷 Portuguese – Native<br>
-🇬🇧 English – B2<br>
-🇩🇪 German – Beginner (started October 2026 🚀)
+🇬🇧 English – C1<br>
 
 ## Languages & Technologies
 
