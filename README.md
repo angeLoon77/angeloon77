@@ -24,24 +24,25 @@ I'm a self-taught developer and Software Engineering student. I balance my degre
 
 ### [Backbone (App)](https://github.com/angeLoon77/Backbone-APP) & [API](https://github.com/angeLoon77/Backbone-API)
 
-A workout tracker for Android and desktop that I'm building solo (currently v1.33a). Instead of typing each record by hand, you paste your whole workout as plain text—in the format I already use to log my training—and the app extracts everything automatically.
+A workout tracker for Android and desktop that I'm building solo (currently v1.4a). Instead of typing each record by hand, you paste your whole workout as plain text—in the format I already use to log my training—and the app extracts everything automatically.
 
 <br clear="left" />
 
 **What it does**
-- Parses free-text workouts (exercises, sets, reps, weights, tags) with a custom regex-based parser.
-- Detects personal records (PRs) automatically and keeps them organized per exercise.
-- Connects a front-end app (Flet) to a secure **Flask REST API**, storing accounts and PRs in **PostgreSQL** (Neon).
-- Runs on mobile and desktop, featuring token-based user authentication and a PT/EN interface.
+- Parses free-text workouts (exercises, sets, reps, weights, tags) with a custom regex-based parser and reports unparsed logs in the background to improve coverage.
+- Detects personal records (PRs) automatically, organizes them per exercise, and suggests the next objective for each lift.
+- Connects a Flet front-end to a **Flask REST API** backed by **PostgreSQL** (Neon), keeping accounts, PRs, and language preferences in sync.
+- Runs on mobile and desktop with signed-token authentication (`itsdangerous`) and a PT/EN interface.
 
 **What I learned building it**
 - Migrating an application from a local SQLite database to a client-server architecture.
-- Building and deploying a secure backend API using Flask and Docker (hosted on Render).
-- Implementing signed-token authentication for user sessions.
-- Protecting the API with rate limiting (Flask-Limiter) per user and per IP, including reading the real client IP behind Render's proxy.
-- Designing a robust regex parser to handle numerous edge cases (decimal weights, one-sided reps, failure tags).
- 
-*Tech: Python, Flet, Flask, PostgreSQL, Docker, REST APIs, Regex, Rate limiting*
+- Building and deploying a backend API with Flask and Docker (hosted on Render), using signed-token authentication (`itsdangerous`) and `bcrypt`.
+- Protecting the API with per-user and per-IP rate limiting (Flask-Limiter), including reading the real client IP behind Render's proxy (`ProxyFix`).
+- Keeping the Flet UI responsive with background threads, busy-state guards, and consistent validation and error handling across HTTP status codes (`400`, `401`, `409`, `429`).
+- Designing a regex parser for edge cases (decimal weights, one-sided reps, failure/warmup tags) with background parser-failure telemetry.
+- Adding PT/EN internationalization (`i18n` JSON locales) persisted per user in the API.
+
+*Tech: Python, Flet, Flask, PostgreSQL, Docker, REST APIs, Flask-Limiter, Regex, i18n*
 
 ## Spoken Languages
 
